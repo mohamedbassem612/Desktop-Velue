@@ -1,6 +1,6 @@
 # Windows deployment
 
-The [Desktop packages workflow](../.github/workflows/desktop-packages.yml) targets Windows x64 with MSVC 2022 and Qt 6.8.3. Its Windows ZIP contains `Velune-Desktop/velune.exe`. Extract the entire folder before launching and install the Microsoft Visual C++ 2015–2022 Redistributable (x64) if needed.
+The [Desktop packages workflow](.github/workflows/desktop-packages.yml) targets Windows x64 with MSVC 2022 and Qt 6.8.3. Its Windows ZIP contains `Velune-Desktop/velune.exe`. Extract the entire folder before launching and install the Microsoft Visual C++ 2015–2022 Redistributable (x64) if needed.
 
 The workflow builds `velune` and `velune-login` with matching Qt Quick and WebEngine modules, OpenSSL and QtKeychain. The Windows packager stages the dependencies with `windeployqt` and checks that the packaged program and audio helper start. Google sign-in, actual audio output, library access and Connect still require functional validation on Windows.
 

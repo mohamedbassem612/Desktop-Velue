@@ -57,8 +57,8 @@ The build compiles C++ and QML without starting the application or running funct
 GitHub currently contains the Linux source and build workflow, but does not publish a ready-to-run binary release. To install the current Qt Quick desktop version on Ubuntu 24.04 (x86_64), clone the repository and run the following from its root:
 
 ```sh
-git clone https://github.com/mohamedbassem612/Velune.git
-cd Velune/desktop
+git clone https://github.com/mohamedbassem612/Desktop-Velue.git
+cd Desktop-Velue
 
 sudo apt-get update
 sudo apt-get install -y build-essential cmake ffmpeg libqt6svg6 qt6-base-dev qt6-declarative-dev \

@@ -93,7 +93,7 @@ Copy-Item $vulkanDll.FullName $native
 Copy-Item "$vulkan/source/LICENSE.txt" "$notices/Vulkan-Loader.txt"
 
 $assets | ConvertTo-Json | Set-Content -Encoding utf8 "$notices/runtime-sources.json"
-Copy-Item "$desktop/../LICENSE", "$desktop/THIRD_PARTY.md", "$desktop/WINDOWS_DEPLOYMENT.md" $notices
+Copy-Item "$desktop/LICENSE", "$desktop/THIRD_PARTY.md", "$desktop/WINDOWS_DEPLOYMENT.md" $notices
 Copy-Item "$openssl/share/openssl/copyright" "$notices/OpenSSL.txt"
 Copy-Item "$env:RUNNER_TEMP/qtkeychain/source/COPYING" "$notices/QtKeychain.txt"
 

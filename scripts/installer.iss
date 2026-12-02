@@ -1,6 +1,6 @@
 ; Inno Setup script for the Velune Desktop Windows installer.
 ; Compiled by the "Build Windows installer" step in .github/workflows/desktop-packages.yml:
-;   iscc /DPackageDir=<staged Velune-Desktop folder> /DAppVersion=<version> /O<output dir> desktop/scripts/installer.iss
+;   iscc /DPackageDir=<staged Velune-Desktop folder> /DAppVersion=<version> /O<output dir> scripts/installer.iss
 
 #ifndef PackageDir
   #error "PackageDir is not defined. Pass /DPackageDir=<path to the staged Velune-Desktop folder>."

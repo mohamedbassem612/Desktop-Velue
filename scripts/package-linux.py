@@ -93,7 +93,7 @@ if previous.exists():shutil.copytree(previous,notices,dirs_exist_ok=True)
 for directory in [Path('/usr/share/doc'),Path('/tmp/velune-qml-deps/root/usr/share/doc')]:
     for doc in directory.glob('*qt*'):
         if (doc/'copyright').is_file():copy(doc/'copyright',notices/(doc.name+'.copyright'))
-copy(ROOT.parent/'LICENSE',notices/'Velune-GPL-3.0.txt')
+copy(ROOT/'LICENSE',notices/'Velune-GPL-3.0.txt')
 copy(ROOT/'THIRD_PARTY.md',notices/'THIRD_PARTY.md')
 if Path('/usr/share/doc/ffmpeg/copyright').is_file():
     copy(Path('/usr/share/doc/ffmpeg/copyright'),notices/'ffmpeg.copyright')
